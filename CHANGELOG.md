@@ -18,6 +18,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - CI: `make security` and the Security workflow run bandit's full
   scan with `pyproject.toml`'s config; `make security` no longer falls
   back to a medium-severity-only run when the full scan fails.
+- CI: the Security workflow audits every locked requirements set
+  (runtime, dev, docs, fuzz, build and sbom), not only some of them,
+  so an advisory in the release tooling fails CI too.
 
 ### Fixed
 
