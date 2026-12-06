@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.38] - 2026-12-06
+
 ### Changed
 
 - `LICENSE` now carries the Apache-2.0 text, byte-identical to
@@ -14,6 +16,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   licence (it was a pointer file, which both read as no licence). The
   terms do not change: Apache-2.0 OR MIT, with the MIT option in
   `LICENSE-MIT`.
+- The shared suite conformance file is split by theme into
+  `tests/test_suite_conformance.py` (versioning, the coverage gate, the
+  Python floor) and `tests/test_suite_conformance_tooling.py` (shipped
+  files, toolchain, CI), each within the 500-line file ceiling and each
+  with its own canonical stamp. Every assertion is unchanged;
+  `_dev_spec` is split into helpers to bring it under the complexity
+  ceilings, and a new check fails if either file goes missing.
 
 ## [0.0.37] - 2026-11-28
 
@@ -433,6 +442,7 @@ the run, locally as well as in CI.
 - interrogate: 100% docstring coverage.
 - ruff + black + mypy (`--strict`) all clean.
 
+[0.0.38]: https://github.com/sebastienrousseau/bankstatementparser-loader-bai2/releases/tag/v0.0.38
 [0.0.37]: https://github.com/sebastienrousseau/bankstatementparser-loader-bai2/releases/tag/v0.0.37
 [0.0.36]: https://github.com/sebastienrousseau/bankstatementparser-loader-bai2/releases/tag/v0.0.36
 [0.0.35]: https://github.com/sebastienrousseau/bankstatementparser-loader-bai2/releases/tag/v0.0.35
