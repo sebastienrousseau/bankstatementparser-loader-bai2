@@ -16,12 +16,5 @@
   },
   "tests/test_real_fixtures_golden.py": {
     "file_lines": 529
-  },
-  "tests/test_suite_conformance.py": {
-    "file_lines": 678
-  },
-  "tests/test_suite_conformance.py::_dev_spec": {
-    "cognitive": 23,
-    "cyclomatic": 12
   }
 }
