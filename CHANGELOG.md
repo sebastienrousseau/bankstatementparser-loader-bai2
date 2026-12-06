@@ -29,6 +29,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   out with `tools/suite_rollout.py`): their docstrings and the
   self-check's failure message now say where to change them. No
   assertion changes.
+- `poetry.lock` takes the open Dependabot updates, with the hashed
+  `requirements/*.txt` exports regenerated from it: lxml 6.2.1,
+  pydantic 2.14.4 (pydantic-core 2.50.5, typing-extensions 4.16.0,
+  typing-inspection 0.4.5), python-dateutil 3.0.0 on Python 3.10 and
+  4.0.0 on 3.11 and later, markdown-it-py 4.3.0, mdit-py-plugins 0.7.0,
+  mypy-extensions 1.2.0 and setproctitle 1.3.8.
 
 ## [0.0.37] - 2026-11-28
 
