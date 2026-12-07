@@ -66,9 +66,9 @@ attrs==26.1.0 ; (python_full_version < "4.0" and python_full_version >= "3.10") 
 bandit==1.9.4 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.10" \
     --hash=sha256:b589e5de2afe70bd4d53fa0c1da6199f4085af666fde00e8a034f152a52cd628 \
     --hash=sha256:f89ffa663767f5a0585ea075f01020207e966a9c0f2b9ef56a57c7963a3f6f8e
-bankstatementparser==0.0.36 ; (python_full_version < "4.0" and python_full_version >= "3.10") and (python_full_version < "4.0" and python_full_version >= "3.10") \
-    --hash=sha256:bdeb4ae68283f1c595fe7b0a1d06b8c9961a66dce1cd7b9866ce38bda98066f5 \
-    --hash=sha256:c4083637a6ee11b3e90b17fadd4bd3b8f260a6e149d17ff5b3bef48902acf784
+bankstatementparser==0.0.37 ; (python_full_version < "4.0" and python_full_version >= "3.10") and (python_full_version < "4.0" and python_full_version >= "3.10") \
+    --hash=sha256:05e81e2c5a14e38bb4a87c3bf5bdbf37c18650869492946f0ed63255037cbccb \
+    --hash=sha256:cf29a69711810d8127b499099c5f44936211d67650e8d06eb625a266f43dfa1a
 black==26.10.1 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.10" \
     --hash=sha256:03c0ddd93bb392e71209903a691767eb366fe1a76deb9509ccbaae9e1f14bb52 \
     --hash=sha256:0ce08b367307b0fd91c9dd1d4084e62b05b3055475f951f0f34a46b6e2393b64 \
