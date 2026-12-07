@@ -2,9 +2,9 @@
 annotated-types==0.7.0 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.8" \
     --hash=sha256:1f02e8b43a8fbbc3f3e0d4f0f4bfc8131bcb4eebe8849b8e5c773f3a1c582a53 \
     --hash=sha256:aff07c09a53a08bc8cfccb9c85b05f1aa9a2a6f23728d790723543408344ce89
-bankstatementparser==0.0.36 ; (python_full_version < "4.0" and python_full_version >= "3.10") and (python_full_version < "4.0" and python_full_version >= "3.10") \
-    --hash=sha256:bdeb4ae68283f1c595fe7b0a1d06b8c9961a66dce1cd7b9866ce38bda98066f5 \
-    --hash=sha256:c4083637a6ee11b3e90b17fadd4bd3b8f260a6e149d17ff5b3bef48902acf784
+bankstatementparser==0.0.37 ; (python_full_version < "4.0" and python_full_version >= "3.10") and (python_full_version < "4.0" and python_full_version >= "3.10") \
+    --hash=sha256:05e81e2c5a14e38bb4a87c3bf5bdbf37c18650869492946f0ed63255037cbccb \
+    --hash=sha256:cf29a69711810d8127b499099c5f44936211d67650e8d06eb625a266f43dfa1a
 defusedxml==0.7.1 ; (python_full_version < "4.0" and python_full_version >= "3.10") and (python_full_version != "3.0.*" and python_full_version != "3.1.*" and python_full_version != "3.2.*" and python_full_version != "3.3.*" and python_full_version != "3.4.*" and python_full_version >= "2.7") \
     --hash=sha256:1bb3032db185915b62d7c6209c5a8792be6a32ab2fedacc84e01b52c51aa3e69 \
     --hash=sha256:a352e7e428770286cc899e2542b6cdaedb2b4953ff269a210103ec58f6198a61
