@@ -86,7 +86,7 @@ description = "A coverage-guided fuzzer for Python and Python extensions."
 optional = false
 python-versions = "*"
 groups = ["fuzz"]
-markers = "python_version >= \"3.12\" and platform_machine == \"x86_64\" and sys_platform == \"linux\""
+markers = "sys_platform == \"linux\" and platform_machine == \"x86_64\" and python_version >= \"3.12\""
 files = [
     {file = "atheris-3.1.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:ec5e11f21a4c197fe91f7aea2b2de88e623c73a21fc07b105ac6329a1588457b"},
     {file = "atheris-3.1.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:f8a9f51ce8369026e8eb7b7174835e8c4c85a1a6db5d9add36c15100779d2a39"},
@@ -705,15 +705,15 @@ test = ["pytest (>=6)"]
 
 [[package]]
 name = "filelock"
-version = "4.5.3"
+version = "4.6.2"
 description = "A platform independent file lock."
 optional = false
 python-versions = ">=3.11"
 groups = ["dev"]
 markers = "python_version >= \"3.11\""
 files = [
-    {file = "filelock-4.5.3-py3-none-any.whl", hash = "sha256:06886998a31a109eba424856c325ba935bc3a3d4c78e902b64a0179780f33ea9"},
-    {file = "filelock-4.5.3.tar.gz", hash = "sha256:d61a1ef06e7eb38e07eff592fc365bbb57e1811fc3f916cd571518a1f2743f60"},
+    {file = "filelock-4.6.2-py3-none-any.whl", hash = "sha256:115d34506566898db8d5ff1e2a09a7a5714442ba3e85c9865bd8fa77d7ce3a05"},
+    {file = "filelock-4.6.2.tar.gz", hash = "sha256:0b1f2853ba8e2497316a5c8df19f02c2d658d3c4374a24206a5c8a0b071f874a"},
 ]
 
 [[package]]
