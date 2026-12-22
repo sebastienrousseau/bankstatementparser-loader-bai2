@@ -86,7 +86,7 @@ description = "A coverage-guided fuzzer for Python and Python extensions."
 optional = false
 python-versions = "*"
 groups = ["fuzz"]
-markers = "python_version >= \"3.12\" and platform_machine == \"x86_64\" and sys_platform == \"linux\""
+markers = "sys_platform == \"linux\" and platform_machine == \"x86_64\" and python_version >= \"3.12\""
 files = [
     {file = "atheris-3.1.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:ec5e11f21a4c197fe91f7aea2b2de88e623c73a21fc07b105ac6329a1588457b"},
     {file = "atheris-3.1.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl", hash = "sha256:f8a9f51ce8369026e8eb7b7174835e8c4c85a1a6db5d9add36c15100779d2a39"},
@@ -683,6 +683,18 @@ files = [
     {file = "defusedxml-0.7.1.tar.gz", hash = "sha256:1bb3032db185915b62d7c6209c5a8792be6a32ab2fedacc84e01b52c51aa3e69"},
 ]
 markers = {dev = "python_version >= \"3.11\""}
+
+[[package]]
+name = "docutils"
+version = "0.23.1"
+description = "Docutils -- Python Documentation Utilities"
+optional = false
+python-versions = ">=3.9"
+groups = ["main"]
+files = [
+    {file = "docutils-0.23.1-py3-none-any.whl", hash = "sha256:08633ce67a7bf227823a363043f0b0e7b6d731e473276349f3a44f5cba39b0e4"},
+    {file = "docutils-0.23.1.tar.gz", hash = "sha256:8a83ac8810e41228b6f20e96a183abd2460a1757f78e2603e3d4b31fe7d29622"},
+]
 
 [[package]]
 name = "exceptiongroup"
