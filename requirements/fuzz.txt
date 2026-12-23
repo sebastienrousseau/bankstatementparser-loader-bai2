@@ -2,7 +2,7 @@
 annotated-types==0.8.0 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.10" \
     --hash=sha256:13b2beaad985e05e2d6407ee4c4f35590b11f8d693a258a561055cac8f64cab7 \
     --hash=sha256:f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0
-atheris==3.1.0 ; (python_full_version < "4.0" and python_full_version >= "3.10") and (python_version >= "3.12" and platform_machine == "x86_64" and sys_platform == "linux") \
+atheris==3.1.0 ; (python_full_version < "4.0" and python_full_version >= "3.10") and (sys_platform == "linux" and platform_machine == "x86_64" and python_version >= "3.12") \
     --hash=sha256:315a0b5c819852b1ffe1ca72efc389c7724881f2c33e4aacb8c6bcec49bd5011 \
     --hash=sha256:ec5e11f21a4c197fe91f7aea2b2de88e623c73a21fc07b105ac6329a1588457b \
     --hash=sha256:f8a9f51ce8369026e8eb7b7174835e8c4c85a1a6db5d9add36c15100779d2a39
@@ -12,6 +12,9 @@ bankstatementparser==0.0.37 ; (python_full_version < "4.0" and python_full_versi
 defusedxml==0.7.1 ; (python_full_version < "4.0" and python_full_version >= "3.10") and (python_full_version != "3.0.*" and python_full_version != "3.1.*" and python_full_version != "3.2.*" and python_full_version != "3.3.*" and python_full_version != "3.4.*" and python_full_version >= "2.7") \
     --hash=sha256:1bb3032db185915b62d7c6209c5a8792be6a32ab2fedacc84e01b52c51aa3e69 \
     --hash=sha256:a352e7e428770286cc899e2542b6cdaedb2b4953ff269a210103ec58f6198a61
+docutils==0.23.1 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.9" \
+    --hash=sha256:08633ce67a7bf227823a363043f0b0e7b6d731e473276349f3a44f5cba39b0e4 \
+    --hash=sha256:8a83ac8810e41228b6f20e96a183abd2460a1757f78e2603e3d4b31fe7d29622
 lxml==6.2.1 ; (python_full_version < "4.0" and python_full_version >= "3.10") and python_full_version >= "3.8" \
     --hash=sha256:0089840a7c503e21c0aa8d460ab2c92086c54205bf2ff77007d14cf14a812c1c \
     --hash=sha256:03208ce61adece89b583a81e2ad3b87d8b3df6a716452bdbac7fb14281d16295 \

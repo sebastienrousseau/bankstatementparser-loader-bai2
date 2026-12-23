@@ -42,7 +42,7 @@ jobs:
       # without resolving anything further.
       - name: Install locked dependencies + this package
         run: |
-          pip install --require-hashes -r requirements/ci.txt
+          python -m pip install --require-hashes -r requirements/ci.txt
           pip install --no-deps -e .
 
       - name: Run tests with the 100% coverage gate
